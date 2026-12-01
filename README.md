@@ -1,6 +1,6 @@
-# firebase_chat
+# chat_with_firebase
 
-A new Flutter project.
+chat used services firebase.
 
 ## Getting Started
 
